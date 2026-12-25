@@ -41,11 +41,11 @@ The answers are organised by day and challenge name, making it easier to find a 
 | Resource | Link |
 |---|---|
 | Official Advent of Cyber | [TryHackMe](https://tryhackme.com/adventofcyber26) |
-| Main Answers Article | [Read on Medium](ADD_MAIN_MEDIUM_URL) |
-| SideQuest Answers Article | [Read on Medium](ADD_SIDEQUEST_MEDIUM_URL) |
-| GitHub Profile | [Kasmya Bhatia](https://github.com/pradhanashwarya2122) |
-| LinkedIn | [Connect with me](ADD_LINKEDIN_URL) |
-| Medium Profile | [Kasmya Bhatia](ADD_MEDIUM_PROFILE_URL) |
+| Main Answers Article | [Read on Medium](https://medium.com/@kasmyabhatia/tryhackme-advent-of-cyber-2026-all-24-days-answers-flags-8a52b085f078) |
+| SideQuest Answers Article | [Read on Medium](https://medium.com/@kasmyabhatia/tryhackme-cypher-creek-sidequests-2026-all-10-answers-flags-%EF%B8%8F-68b7ff028f2c) |
+| GitHub Profile | [Kasmya Bhatia](https://github.com/kasmya) |
+| LinkedIn | [Connect with me](https://linkedin.com/in/kasmya) |
+| Medium Profile | [Kasmya Bhatia](https://medium.com/@kasmyabhatia) |
 
 ---
 
