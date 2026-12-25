@@ -37,5 +37,3 @@ Cybersecurity · CTF · AI/ML · Technical Research
 ---
 
 *Made with ♡ by Kasmya · Happy Hacking!*
-
-*Independent educational resource. Not affiliated with or endorsed by TryHackMe.*
