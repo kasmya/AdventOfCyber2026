@@ -1,43 +1,43 @@
 # 🎄 TryHackMe Advent of Cyber 2026
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge\&logo=tryhackme)" />   \<img src="[https://img.shields.io/badge/Challenges-24-blue?style=for-the-badge](https://img.shields.io/badge/Challenges-24-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/SideQuests-10-purple?style=for-the-badge](https://img.shields.io/badge/SideQuests-10-purple?style=for-the-badge)" /> \</p>
 
-\<p align="center">   \<b>24 Days. 24 Challenges. One Christmas of Cybersecurity.\</b>   \<br />   \<i>By Kasmya Bhatia ♡\</i> \</p>
+\
+
+
+\<p align="center">   \<b>24 Days. 24 Challenges. One Christmas of Cybersecurity.\</b>   \<br>   \<i>Documenting the challenges, answers and flags ♡\</i> \</p>
 
 ---
 
-## About
+## ✨ About
 
-My answer collection for **TryHackMe Advent of Cyber 2026**, including all 24 daily challenges and the 10 bonus Cypher Creek SideQuests.
+A collection of my **TryHackMe Advent of Cyber 2026** answers, flags and challenge findings, covering all 24 daily challenges and 10 bonus Cypher Creek SideQuests.
 
-This repository serves as a quick reference for challenge answers, flags, and documented findings.
+## 🎯 Challenge Collections
 
-## Challenge Collections
+| Collection                                                     | Contents                           |
+| -------------------------------------------------------------- | ---------------------------------- |
+| [🎄 Advent of Cyber 2026](Advent-of-Cyber-2026.md)             | Daily challenge answers and flags  |
+| [🏔️ Cypher Creek SideQuests](Cypher-Creek-SideQuests-2026.md) | All 10 SideQuest answers and flags |
 
-| Collection                                                     | Description                                   |
-| -------------------------------------------------------------- | --------------------------------------------- |
-| [🎯 Advent of Cyber 2026](Advent-of-Cyber-2026.md)             | Answers and flags for the 24 daily challenges |
-| [🏔️ Cypher Creek SideQuests](Cypher-Creek-SideQuests-2026.md) | Answers and flags for all 10 SideQuests       |
+## 📝 Medium Articles
 
-## Articles
+- [Advent of Cyber 2026: All 24 Days — Answers & Flags](https://medium.com/@kasmyabhatia/tryhackme-advent-of-cyber-2026-all-24-days-answers-flags-8a52b085f078)
+- [Cypher Creek SideQuests 2026: All 10 Answers & Flags](https://medium.com/@kasmyabhatia/tryhackme-cypher-creek-sidequests-2026-all-10-answers-flags-%EF%B8%8F-68b7ff028f2c)
 
-- [Advent of Cyber 2026 — Medium](https://medium.com/@kasmyabhatia/tryhackme-advent-of-cyber-2026-all-24-days-answers-flags-8a52b085f078)
-- [Cypher Creek SideQuests 2026 — Medium](https://medium.com/@kasmyabhatia/tryhackme-cypher-creek-sidequests-2026-all-10-answers-flags-%EF%B8%8F-68b7ff028f2c)
-
-## About Me
+## 👩‍💻 Author
 
 **Kasmya Bhatia**
 
-Cybersecurity | CTF | AI/ML | Technical Research
+Cybersecurity · CTF · AI/ML · Technical Research
 
-- [GitHub](https://github.com/kasmya)
-- [Medium](https://medium.com/@kasmyabhatia)
-- [LinkedIn](https://linkedin.com/in/kasmya)
+[GitHub](https://github.com/kasmya) · [Medium](https://medium.com/@kasmyabhatia) · [LinkedIn](https://linkedin.com/in/kasmya)
 
 ---
 
-*An independent educational collection. TryHackMe and its challenge content belong to their respective owners. Practise cybersecurity only in authorised environments.*
+\<p align="center">
+&#x20; \<sub>Made with ♡ by Kasmya · Happy Hacking!\</sub>
+\</p>
 
 \<p align="center">
-&#x20; Made with ♡ by Kasmya
+&#x20; \<sub>Independent educational resource. Not affiliated with or endorsed by TryHackMe.\</sub>
 \</p>
