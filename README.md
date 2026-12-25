@@ -1,10 +1,12 @@
 # 🎄 TryHackMe Advent of Cyber 2026
 
+![Advent of Cyber](https://img.shields.io/badge/TryHackMe-Advent_of_Cyber_2026-red?style=for-the-badge&logo=tryhackme)
+![Daily Challenges](https://img.shields.io/badge/Daily_Challenges-24-blue?style=for-the-badge)
+![SideQuests](https://img.shields.io/badge/SideQuests-10-purple?style=for-the-badge)
 
-\
+**24 Days. 24 Challenges. One Christmas of Cybersecurity.**
 
-
-\<p align="center">   \<b>24 Days. 24 Challenges. One Christmas of Cybersecurity.\</b>   \<br>   \<i>Documenting the challenges, answers and flags ♡\</i> \</p>
+*Documenting the challenges, answers and flags ♡*
 
 ---
 
@@ -14,9 +16,9 @@ A collection of my **TryHackMe Advent of Cyber 2026** answers, flags and challen
 
 ## 🎯 Challenge Collections
 
-| Collection                                                     | Contents                           |
-| -------------------------------------------------------------- | ---------------------------------- |
-| [🎄 Advent of Cyber 2026](Advent-of-Cyber-2026.md)             | Daily challenge answers and flags  |
+| Collection | Contents |
+|---|---|
+| [🎄 Advent of Cyber 2026](Advent-of-Cyber-2026.md) | Daily challenge answers and flags |
 | [🏔️ Cypher Creek SideQuests](Cypher-Creek-SideQuests-2026.md) | All 10 SideQuest answers and flags |
 
 ## 📝 Medium Articles
@@ -34,10 +36,6 @@ Cybersecurity · CTF · AI/ML · Technical Research
 
 ---
 
-\<p align="center">
-&#x20; \<sub>Made with ♡ by Kasmya · Happy Hacking!\</sub>
-\</p>
+*Made with ♡ by Kasmya · Happy Hacking!*
 
-\<p align="center">
-&#x20; \<sub>Independent educational resource. Not affiliated with or endorsed by TryHackMe.\</sub>
-\</p>
+*Independent educational resource. Not affiliated with or endorsed by TryHackMe.*
