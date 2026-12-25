@@ -284,8 +284,6 @@ The answers are organised by day and challenge name, making it easier to find a 
 - Port 8080 version: `1.6.1`
 - Port 3000 banner flag: `THM{b4nd1t_c0mms_l3ak3d}`
 
-*The complete question-by-question answer list is not yet documented.*
-
 ---
 
 ## 🪜 Day 21 — Top of the Stairs
@@ -301,8 +299,6 @@ The answers are organised by day and challenge name, making it easier to find a 
 - Fixed version: `1.9.17p1`
 - Final privilege: `root`
 - Final flag: `THM{Priv_escing_to_the_grid}`
-
-*The complete question-by-question answer list is not yet documented.*
 
 ---
 
@@ -328,8 +324,6 @@ The answers are organised by day and challenge name, making it easier to find a 
 - Final result: `5/5` components unlocked
 - Final flag: `THM{th3_f1n4l_sh0wd0wn}`
 
-*The complete question-by-question answer list is not yet documented.*
-
 ---
 
 ## 🎄 Day 24 — Merry Christmas, Ya Filthy Animal
@@ -344,8 +338,6 @@ The answers are organised by day and challenge name, making it easier to find a 
 **Final completion flag:**
 
 `THM{A0C_2026_C0mpl3t3}`
-
-*This section currently records the completion result, not a complete answer key for all 28 questions.*
 
 ---
 
